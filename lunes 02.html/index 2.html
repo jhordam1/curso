@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> formularios</title> 
+       <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+  >
+    </head>
+    <body>
+        <main class="container">
+            <h1>fortmularios+imputs</h1>
+
+            <form>
+        <h2>Inputs</h2>
+
+        <label for="input">Input tipo Texto</label>
+        <input id="input1" placeholder="ingresa algun texto" />
+
+        <label>
+            input (solo lectura)
+            <input readonly value="copia este codigo" placeholder="input de solo lectura" type="text"/>
+        </label>
+
+        <label>
+        input (desactivado)
+        <input disabled placeholder="input desactivado" type="text" />
+        </label>
+
+        <label>
+        input (number)
+        <input placeholder="edad Ej. 18" type="number" min="18" max="90" />
+        </label>
+
+        <label>
+        input (email)
+        <input placeholder="Correo Ej. correo@mail.com" type="email" />
+        </label>
+
+        <label>
+        input (rango)
+        <input type="range" min="0" max="100" step="10" />
+        </label>
+
+        <label>
+        input (url)
+        <input type="url" placeholder="Ej. misitio.com"/>
+        </label>
+
+         <label>
+        input (telefono)
+        <input type="tel" placeholder="Ej. misitio.com" />
+        </label>
+
+         <label>
+        input (pasword)
+        <input type="password" placeholder="password" />
+        </label>
+
+         <label>
+        input (tipo color)
+        <input type="color" />
+        </label>
+
+         <label>
+        input (busqueda)
+        <input type="search" />
+        </label>
+
+         <label>
+        input (archivo - selecciona un archivo a las vez)Ej. .png
+        <input type="file" accept=".png" />
+        </label>
+
+         <label>
+        input (archivo - selecciona multiples archivos)Ej. .png
+        <input type="file" accept=".png" multiple />
+        </label>
+
+        <input type="hidden" value="datos ocultos">
+
+        <input type="submit" value="Guardar">
+    <form>
+
+        </form>
+        <h2>input tipo fecha</h2>
+
+        <label>
+            input tipo fecha y hora
+            ><input type="datetime-local">
+        </label>
+
+        <label>
+            input tipo fecha
+            ><input type="date">
+        </label>
+
+        <label>
+            input tipo hora
+            ><input type="time">
+        </label>
+
+        <label>
+            input tipo semama
+            ><input type="week">
+        </label>
+
+        <label>
+            input tipo mes
+            ><input type="month">
+        </label>
+
+        <input type="submit" value="guardar"
+    </form>
+
+    <form>
+        <h2>textarea</h2>
+
+        <label>
+            <textarea placeholder="escribe una describcion sobre ti..." rows="6" cols="4">hola a todos</textarea>
+        </label>
+    </form>
+  </main>
+</body>
+</html>
